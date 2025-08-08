@@ -1,0 +1,67 @@
+# Ignore environment settings
+.env
+*.env
+
+# Ignore database dumps or raw SQL exports
+*.sql
+*.sqlite
+database/*.sql
+
+# Ignore IDE or editor folders
+.vscode/
+.idea/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore vendor libraries or dependencies if not needed
+node_modules/
+vendor/
+
+# Ignore PHP session files or cache
+*.log
+*.cache
+*.bak
+*.tmp
+
+# Ignore compiled files
+*.class
+*.pyc
+*.o
+*.exe
+*.out
+
+# Ignore uploads or generated assets
+frontend/assets/images/uploads/
+frontend/assets/images/screenshots/
+
+# Ignore backup files
+*.~*
+*.swp
+
+# Ignore test results
+/tests/__pycache__/
+tests/*.log
+
+# Ignore personal config files
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# Ignore composer dependencies if not needed (PHP projects)
+composer.lock
+
+# Ignore files generated during deployment
+*.zip
+*.tar.gz
+
+# Ignore database storage files
+*.frm
+*.ibd
+*.myd
+*.myi
+*.sdi
+
+# Ignore all .DS_Store from macOS
+**/.DS_Store
